@@ -1,0 +1,330 @@
+{
+ "faces": "faces.json",
+ "out": "out",
+ "titleblock": {
+  "dwf": null,
+  "layer": "G-ANNO-TTLB",
+  "column_from": 0.922,
+  "labels": [
+   "KEYMAP",
+   "Hiệu chỉnh",
+   "Dự án / Project",
+   "Địa điểm",
+   "Chủ đầu tư",
+   "Tư vấn thiết kế",
+   "Giám đốc dự án",
+   "Đồng giám đốc",
+   "Chủ nhiệm",
+   "Chủ trì",
+   "Thiết kế/",
+   "Thể hiện",
+   "Kiểm /",
+   "Khu vực",
+   "Hạng mục",
+   "Bộ môn",
+   "Phần /",
+   "Tên bản vẽ",
+   "Giai đoạn",
+   "Thời gian phát hành",
+   "Tỷ lệ /",
+   "Khổ giấy",
+   "Ký hiệu bản vẽ",
+   "Sheet number"
+  ]
+ },
+ "layer_map": {
+  "A-WALL": "A-WALL",
+  "S-STRS": "S-STRS",
+  "A-ROOF": "A-ROOF",
+  "S-BEAM": "S-BEAM",
+  "A-CLNG": "A-CLNG",
+  "A-ROOF-OTLN": "A-ROOF-OTLN",
+  "A-GENM": "A-GENM",
+  "A-FLOR-HRAL": "A-FLOR-HRAL",
+  "i_thay": "A-FLOR",
+  "i_cot": "S-COLS",
+  "i_cua": "A-DOOR",
+  "Layer0": "A-DETL"
+ },
+ "levels": [
+  [
+   0,
+   "+0.000  TẦNG 1"
+  ],
+  [
+   3600,
+   "+3.600  TẦNG 2"
+  ]
+ ],
+ "ground_z": -450,
+ "grids": {
+  "X": {
+   "pos": [
+    0,
+    4000,
+    8000,
+    12000
+   ],
+   "names": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  },
+  "Y": {
+   "pos": [
+    0,
+    4000,
+    8000
+   ],
+   "names": [
+    "A",
+    "B",
+    "C"
+   ]
+  }
+ },
+ "sheets": [
+  {
+   "no": "A-0-01",
+   "name": "TỔNG MẶT BẰNG",
+   "file": "A-0-01_Tong_mat_bang",
+   "scale": 100,
+   "view": [
+    "x",
+    "y",
+    "z"
+   ],
+   "window": [
+    -5000,
+    -5000,
+    17000,
+    13000
+   ],
+   "res": 12
+  },
+  {
+   "no": "A-1-01",
+   "name": "MẶT BẰNG TẦNG 1",
+   "file": "A-1-01_Mat_bang_tang_1",
+   "scale": 50,
+   "view": [
+    "x",
+    "y",
+    "z"
+   ],
+   "window": [
+    -2000,
+    -2000,
+    14000,
+    10000
+   ],
+   "res": 8,
+   "cuts": [
+    [
+     2,
+     1200,
+     1
+    ]
+   ],
+   "section": [
+    2,
+    1200
+   ],
+   "grid_x": "X",
+   "grid_y": "Y"
+  },
+  {
+   "no": "A-1-02",
+   "name": "MẶT BẰNG TẦNG 2",
+   "file": "A-1-02_Mat_bang_tang_2",
+   "scale": 50,
+   "view": [
+    "x",
+    "y",
+    "z"
+   ],
+   "window": [
+    -2000,
+    -2000,
+    14000,
+    10000
+   ],
+   "res": 8,
+   "cuts": [
+    [
+     2,
+     4800,
+     1
+    ]
+   ],
+   "section": [
+    2,
+    4800
+   ],
+   "grid_x": "X",
+   "grid_y": "Y"
+  },
+  {
+   "no": "A-1-05",
+   "name": "MẶT BẰNG MÁI",
+   "file": "A-1-05_Mat_bang_mai",
+   "scale": 50,
+   "view": [
+    "x",
+    "y",
+    "z"
+   ],
+   "window": [
+    -2000,
+    -2000,
+    14000,
+    10000
+   ],
+   "res": 8,
+   "grid_x": "X",
+   "grid_y": "Y"
+  },
+  {
+   "no": "A-2-01",
+   "name": "MẶT ĐỨNG TRỤC A - D",
+   "file": "A-2-01_Mat_dung_A-D",
+   "scale": 50,
+   "view": [
+    "y",
+    "z",
+    "x"
+   ],
+   "window": [
+    -2000,
+    -1000,
+    10000,
+    9000
+   ],
+   "grid_x": "Y",
+   "levels": true,
+   "ground": true
+  },
+  {
+   "no": "A-2-02",
+   "name": "MẶT ĐỨNG TRỤC D - A",
+   "file": "A-2-02_Mat_dung_D-A",
+   "scale": 50,
+   "view": [
+    "-y",
+    "z",
+    "-x"
+   ],
+   "window": [
+    -10000,
+    -1000,
+    2000,
+    9000
+   ],
+   "grid_x": "-Y",
+   "levels": true,
+   "ground": true
+  },
+  {
+   "no": "A-2-03",
+   "name": "MẶT ĐỨNG TRỤC 1 - 7",
+   "file": "A-2-03_Mat_dung_truoc",
+   "scale": 50,
+   "view": [
+    "x",
+    "z",
+    "-y"
+   ],
+   "window": [
+    -2000,
+    -1000,
+    14000,
+    9000
+   ],
+   "grid_x": "X",
+   "levels": true,
+   "ground": true
+  },
+  {
+   "no": "A-2-04",
+   "name": "MẶT ĐỨNG TRỤC 7 - 1",
+   "file": "A-2-04_Mat_dung_sau",
+   "scale": 50,
+   "view": [
+    "-x",
+    "z",
+    "y"
+   ],
+   "window": [
+    -14000,
+    -1000,
+    2000,
+    9000
+   ],
+   "grid_x": "-X",
+   "levels": true,
+   "ground": true
+  },
+  {
+   "no": "A-3-01",
+   "name": "MẶT CẮT 1-1",
+   "file": "A-3-01_Mat_cat_1-1",
+   "scale": 50,
+   "view": [
+    "-y",
+    "z",
+    "-x"
+   ],
+   "window": [
+    -10000,
+    -1500,
+    2000,
+    9000
+   ],
+   "cuts": [
+    [
+     0,
+     6000,
+     -1
+    ]
+   ],
+   "section": [
+    0,
+    6000
+   ],
+   "grid_x": "-Y",
+   "levels": true
+  },
+  {
+   "no": "A-3-02",
+   "name": "MẶT CẮT B-B",
+   "file": "A-3-02_Mat_cat_B-B",
+   "scale": 50,
+   "view": [
+    "x",
+    "z",
+    "-y"
+   ],
+   "window": [
+    -2000,
+    -1500,
+    14000,
+    9000
+   ],
+   "cuts": [
+    [
+     1,
+     4000,
+     -1
+    ]
+   ],
+   "section": [
+    1,
+    4000
+   ],
+   "grid_x": "X",
+   "levels": true
+  }
+ ]
+}
